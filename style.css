@@ -1,0 +1,32 @@
+@font-face{font-family:"Hanken Grotesk";src:url(hanken-grotesk.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(hanken-grotesk-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url(space-grotesk.woff2) format("woff2");font-weight:700;font-display:swap}
+/* The app's Red tower look, day and night. */
+:root{color-scheme:light dark;--ground:#f1f5f5;--depth:#e9efef;--text:#0f2326;--muted:#435457;--link:#a83614;--line:rgb(15 35 38/.14)}
+@media(prefers-color-scheme:dark){:root{--ground:#0b1a1d;--depth:#0f2125;--text:#f0f5f5;--muted:#a9babc;--link:#ff9266;--line:rgb(240 245 245/.16)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--ground)}
+body{margin:0;color:var(--text);background:linear-gradient(var(--ground),var(--depth));font:17px/1.55 "Hanken Grotesk",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}
+.wrap{max-width:43rem;margin:0 auto;padding:max(8px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) 64px max(20px,env(safe-area-inset-left))}
+header{display:flex;align-items:center;justify-content:space-between;min-height:64px}
+.brand,nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--text)}
+.brand{gap:10px}
+.brand img{display:block}
+.brand svg{width:83px;height:28.5px;fill:currentColor}
+nav{display:flex;margin-right:-10px;font-size:16px}
+nav a{padding:0 10px;white-space:nowrap;color:var(--muted)}
+nav a:hover{color:var(--text)}
+nav a[aria-current]{color:var(--link);font-weight:600}
+a{color:var(--link);text-underline-offset:.2em;overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:4px}
+.scene img{display:block;width:100%;height:auto;margin-top:8px;border-radius:20px}
+h1,h2{font-family:"Space Grotesk","Hanken Grotesk",sans-serif;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(2rem,1.4rem + 3vw,2.75rem);line-height:1.1;letter-spacing:-.03em;margin:32px 0 8px}
+h2{font-size:1.25rem;line-height:1.3;letter-spacing:-.01em;margin:36px 0 8px}
+p{margin:0 0 12px;text-wrap:pretty}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin-bottom:8px}
+li::marker{color:var(--link)}
+.date{color:var(--muted)}
+.lead{font-size:1.2rem;margin:20px 0 0}
+footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted)}
